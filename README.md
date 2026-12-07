@@ -18,7 +18,7 @@
 - 🌱  I'm on track for learning more about Artificial Intelligence, Application Development, and Cloud Architecture.
 -->
 
-
+<!--
 ## Connect with Me
 <div align="center">
 <a href="https://linkedin.com/in/nirmal-naveen" target="_blank">
@@ -28,7 +28,7 @@
 <img src=https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white />
 </a>
 </div>  
-
+-->
 
 
 <!-- GitHub stats section -->
